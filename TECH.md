@@ -34,4 +34,4 @@
 - **FETCH_NEXT**  
   Fetch next micro-instruction (or next macro-instruction, depending on your control logic).
 
-**In one line:** read word at `[R2]`, XOR with `SEC_KEY`, put result in R1, then cleanup and fetch next. So it's one microcode “step” for a load-XOR-store crypto path (e.g. one word of a stream cipher or simple masking).
+**In one line:** read word at `[R2]`, XOR with `SEC_KEY`, put result in R1, then cleanup and fetch next. So it's one microcode “step” for a load-XOR-store crypto path
